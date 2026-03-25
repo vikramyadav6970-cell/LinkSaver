@@ -12,6 +12,6 @@
   <li>First download the zip and extract it</li>
   <li>Visit chrome://extensions</li>
   <li>Turn on developer mode</li>
-  <li>Then upload the floder</li>
+  <li>Then upload the folder</li>
 </ul>
 <p><b>Hurray!! know you can access the extension in chrome browser</b></p>
